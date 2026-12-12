@@ -971,6 +971,21 @@ Después, con `flota/consumidores.py --lock-candidato` (36 consumidores del gate
 `advisory` que ya tenían con el lock de `v2.0.27`. `sellar.py --comprobar`: lock al día
 (90 archivos). Suite: 555 pruebas OK. Calibración inversa: exit 0.
 
+### `v2.0.29`, 2026-12-12 — el lock, tras las tandas de la fábrica del 2026-12-11/12
+
+Autorizada por Luis Monsalve el 2026-12-12 («publica los jueces»).
+**Reversión:** antes de este tag `v2` apuntaba a `e87be4c` (`v2.0.28`).
+
+Lo que entra, después de `v2.0.28`: sólo el lock, resellado desde `main` de la fábrica
+(`0bfb075`): cambian los hooks sellados `autoprueba.ts`, `dominio/inicio.ts`,
+`entorno.ts` y `gate-antes-del-push.ts`, entre otros. Ningún juez cambia.
+
+**Por qué `v2.x`**: el lock anterior entra al historial, así que lo que hoy coincide con
+él pasa a «atrasada», que sólo AVISA.
+
+**Radio: no lo comprobé contra la flota** (`consumidores.py` leyó 0 repos en SERNAFOR el
+2026-12-11). Comprobado: `sellar.py --comprobar` al día (90 archivos); suite 555 pruebas OK.
+
 ### Migrar a una mayor nueva
 
 Se cambia el `@vN` de cada `uses:` **a propósito**, uno a uno. No hay prisa: la

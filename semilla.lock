@@ -13,15 +13,15 @@
 #
 # 90 archivos.
 
-84d5c9f0d08b2e413b145393173a1e5ddc7a213bc67fe921f557bb430a3d2229  .claude/hooks/autoprueba.ts
+f109287361de4dd868f49133ea2f8fef957fd8496ec2fe55d68251ede189b8b2  .claude/hooks/autoprueba.ts
 7018d2b11718fc7516cb1a9961443ab2471b8d74d902f7cc0e9bf96382dc18d7  .claude/hooks/dominio/empuje.ts
-15375450cb7168b41c6734526f5960b8c9f80d4853ad80b5c2ffb393b255523d  .claude/hooks/dominio/inicio.ts
+ccc9693c8d95bc3eff4c6f651dab56d659ad5ef4de671d18564d609e208f8a6c  .claude/hooks/dominio/inicio.ts
 d70a9a7b934d6bb4d732c3ea26612e9461b2d419ce746fe0764b6a93b158fc06  .claude/hooks/dominio/programas.ts
 c3b19b040a9b12a1b831a12885810d31f48c46eb0b566e7d3defcd2ba9788eaa  .claude/hooks/dominio/rutas.ts
 5ec484149b5c0755d4284ad66430010e48a6559e91d49d34560bb15a177a2056  .claude/hooks/dominio/selladas.ts
 993d09680314e30e56b524eb72a3752b4722e79e5a6cb1437bb0fb2ee5b23969  .claude/hooks/dominio/shell.ts
-2e8d77c86b8d167731469c98fbdc250cf628bbe30608148c7582cbb7f4bb8879  .claude/hooks/entorno.ts
-cfd916f73157ec0159764c7cd9d351ec3ebf20027c0dec1fdee45196f1c40707  .claude/hooks/gate-antes-del-push.ts
+8fff5f31ce3002b4064c51d14be306782424f587bde6e721b1829bfee167b89e  .claude/hooks/entorno.ts
+c63fe6d266bfff9c8177eb987f9f372b004d7439102ff02e6d1cf962b13cc48c  .claude/hooks/gate-antes-del-push.ts
 2c8f9e91a69a3f0cee3434b54665f259ae33f8c47fc877c98a98967ffb73056b  .claude/hooks/inicio-de-sesion.ts
 4f23a64d434bf307a232d995c41bc7f5f6a5d47ade16ad8ae3cd257e0b971cf3  .claude/hooks/package.json
 f9a20f7247ab9dc67f060ebb595f751dab40e1fc39800890dba6d9d31dd4b290  .claude/hooks/proteger-selladas.ts
