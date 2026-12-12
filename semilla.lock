@@ -11,7 +11,7 @@
 # fallaría en cada checkout de Windows por un motivo que no es el contenido, y
 # un juez que falla por algo que no importa se suprime en una semana.
 #
-# 90 archivos.
+# 91 archivos.
 
 f109287361de4dd868f49133ea2f8fef957fd8496ec2fe55d68251ede189b8b2  .claude/hooks/autoprueba.ts
 7018d2b11718fc7516cb1a9961443ab2471b8d74d902f7cc0e9bf96382dc18d7  .claude/hooks/dominio/empuje.ts
@@ -25,7 +25,7 @@ c63fe6d266bfff9c8177eb987f9f372b004d7439102ff02e6d1cf962b13cc48c  .claude/hooks/
 2c8f9e91a69a3f0cee3434b54665f259ae33f8c47fc877c98a98967ffb73056b  .claude/hooks/inicio-de-sesion.ts
 4f23a64d434bf307a232d995c41bc7f5f6a5d47ade16ad8ae3cd257e0b971cf3  .claude/hooks/package.json
 f9a20f7247ab9dc67f060ebb595f751dab40e1fc39800890dba6d9d31dd4b290  .claude/hooks/proteger-selladas.ts
-b4ed585810129466c2d536bf1c1a731b4eb24f920c1c5d89b2b68a57663bdb82  .claude/hooks/selladas.json
+8dd85f6a10092a1bce9cd3ac84c7341e14cc5796cd2047447584949f5c18d2cd  .claude/hooks/selladas.json
 c264dfd1cc177bd6dfe841bc5b599aec29e472837cd55784a8f278684d946749  .claude/hooks/tsconfig.json
 a7b755878e4a9fe3ea97467c19e57cd290995f8650fd566d5d2971d5c2e1bbcf  .claude/settings.json
 066c472be5ec5640f6a5257b74d79eb7aeda81929690c70c9a610bdc6dad258c  .githooks/pre-push
@@ -78,7 +78,7 @@ a5a8d73abb6b9f428754011591193a98aa168cc38fc8af48777d45076d76fb00  backend/tests/
 36b7430d47bd7b35d2c661534a0e31af8eac2bdb024d992d497d8421dc2bdbed  backend/tests/contrato/test_guards.py
 86ed8dab87d2ce7e4cf479db3cebc2dfd4e367aac27dc12abcc3ba7051d14d78  backend/tests/contrato/test_health.py
 a4e5c19c8483039b4d0e5effeb9ae269d614984378152650f691a90fce66645c  backend/tests/contrato/test_la_semilla_importa.py
-ffb5855e6b39a4b8227f575dc5ce445c1ac132cacdb52f223ec94786dcc139d0  backend/tests/contrato/test_log_inmutable.py
+e3ee869a29e0191f04833a348582aadf1113f4e6d4a2b540577e86133d315c66  backend/tests/contrato/test_log_inmutable.py
 4f354a092e39f5a3849bf3b2c9f035b58e463ca182a19e39c272ee7362f9e4ee  backend/tests/contrato/test_minimizacion.py
 5524539ca8cd4bc00e3dc8e271fe04f1f36ffd7c265aa277559fc8119385ddc3  backend/tests/contrato/test_pkce.py
 b92b7e9cf0d26d430faa687fc1508876ad9b9e2b06a011fb84f296f55c25f8cc  backend/tests/contrato/test_registro_integro.py
@@ -99,6 +99,7 @@ c7042bfa216d540a29f35db196161831cd54abd95a13ecf8aa3249aadf8beb2a  db/0000_07_cad
 1cd9cff20e8bcfc4f42429456eb67658b65314455b10fa8fee9dfc0fe89bf6e9  db/0000_10_conservacion_permanente.sql
 b4cef785915196ff53a208cb159dcfb43d2006b67ad849867b837c64396e6d6e  db/0000_11_registro_integro.sql
 fa6e9e3e794574afb1355862dec391f850c2cf8824508b022e4d606c4c6051cb  db/0000_12_sesion_revocada.sql
+779c64f7a238683c0ca0ad68cbb50d9d3f329ca5e120e10e34300c25b6430fb2  db/0000_13_purga_restituida.sql
 32bf0d3f53384057b084a597ee5f5457d2ea537b2bfb82ce438ca5e870ffae33  docker-compose.fragmento.yml
 076f4a15e0373d2a73d5a89848d1d6c7df2a94f01478acc2d97b4a9acbf91680  frontend/Dockerfile
 332089d6b75df4e92a6aa6c55af13b5ed782d3ecb1cc3de96b8a1f2d19155002  frontend/nginx.conf

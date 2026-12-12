@@ -986,6 +986,16 @@ Lo que entra, después de `v2.0.28`: sólo el lock, resellado desde `main` de la
 **Radio: no lo comprobé contra la flota** (`consumidores.py` leyó 0 repos en SERNAFOR el
 2026-12-11). Comprobado: `sellar.py --comprobar` al día (90 archivos); suite 555 pruebas OK.
 
+### `v2.0.30`, 2026-12-12 — el lock con la purga restituida (A29)
+
+Autorizada por Luis Monsalve el 2026-12-12 (revertir la conservación permanente y publicar).
+**Reversión:** antes de este tag `v2` apuntaba a `2c636b4` (`v2.0.29`).
+
+Lo que entra: sólo el lock, resellado desde `main` de la fábrica (`4a3fed6`): pieza nueva
+`db/0000_13_purga_restituida.sql` (91 archivos) y `test_log_inmutable.py` reescrito. Ningún
+juez cambia. **Radio: no lo comprobé contra la flota.** `sellar.py --comprobar` al día;
+suite de jueces en verde.
+
 ### Migrar a una mayor nueva
 
 Se cambia el `@vN` de cada `uses:` **a propósito**, uno a uno. No hay prisa: la
